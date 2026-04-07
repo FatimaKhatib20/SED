@@ -1,0 +1,4 @@
+,Model,Accuracy,Precision,Recall,F1
+0,ResNet_IF,0.809,0.813,0.807,0.804
+1,EfficientNet_BF,0.823,0.821,0.823,0.829
+2,MLP_TF,0.817,0.827,0.816,0.812

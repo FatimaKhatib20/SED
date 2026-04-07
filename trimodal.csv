@@ -1,0 +1,3 @@
+,Model,Fusion,Accuracy,Precision,Recall,F1 
+0,IF_BF_TF,Early,0.856,0.849,0.853,0.858
+1,IF_BF_TF,Late,0.864,0.852,0.861,0.859
